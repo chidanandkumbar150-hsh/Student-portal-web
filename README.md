@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hey, I'm Chidanand 👋
 
-<!--
-**chidanandkumbar150-hsh/chidanandkumbar150-hsh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I enjoy turning everyday ideas into web interfaces that feel clear, thoughtful, and easy to use.
 
-Here are some ideas to get you started:
+## A project I'm proud of
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Northstar Academy — Student Portal
+
+A responsive school dashboard concept designed to make a busy school day easier to scan. It brings student records, attendance, courses, and notices together in one calm interface.
+
+- **Built with:** HTML and CSS
+- **Includes:** student directory, attendance snapshots, course cards, notices, and a student-entry form
+- **Design focus:** responsive layouts, clear visual hierarchy, and accessible markup
+
+> This is a front-end concept: the dashboard and form are visual prototypes, not connected to a backend.
+
+[Explore the project](https://github.com/chidanandkumbar150-hsh/chidanandkumbar150-hsh)
+
+---
+
+I’m here to keep learning, build useful things, and make the next interface a little better than the last.
